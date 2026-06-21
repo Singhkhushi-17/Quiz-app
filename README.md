@@ -66,7 +66,12 @@ Used `data-*` attributes (`dataset.correct`) to identify correct answers.
 
 ## 📸 Screenshot
 
-Add a screenshot of your Quiz App here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0ea212cd-4464-4e19-8bf4-9b96b1eb6bf6" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e132e2cc-58b6-44d8-be9a-43734e817058" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5356c032-6dfc-4f4e-956c-e3391f9417be" />
+
+
+
 
 ## 🔗 GitHub Repository
 
